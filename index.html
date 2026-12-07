@@ -1,11 +1,372 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shiv's Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shivansh Pathak — CSBS undergraduate at MITS-DU Gwalior crafting thoughtful web applications, applied AI/ML systems, and editorial digital interfaces." />
+  <title>Shivansh Pathak — Developer, Builder &amp; CSBS Student</title>
+
+  <!-- Editorial & Technical Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- GSAP & ScrollTrigger -->
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+  <!-- Interactive Portfolio Script -->
+  <script defer src="script.js"></script>
 </head>
 <body>
-    <H1 style = "color: blue; text-align: center;"> Hello Shivansh</H1>
+  <!-- Custom Circular Cursor (Desktop / Non-Touch Only) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true">
+    <span class="cursor-label"></span>
+  </div>
+
+  <!-- Minimal Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" data-cursor="Home">
+        <span class="brand-name">Shivansh Pathak</span>
+        <span class="brand-code">BTCB25O1121</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#journey" data-cursor="Story">Journey</a>
+        <a href="#about" data-cursor="About">About</a>
+        <a href="#projects" data-cursor="Work">Projects</a>
+        <a href="#experience" data-cursor="Timeline">Experience</a>
+        <a href="#skills" data-cursor="Stack">Skills</a>
+        <a href="#contact" class="nav-cta" data-cursor="Connect">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="hero section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill" data-hero-anim>
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to internships, collaborative builds &amp; hackathons</span>
+          </div>
+
+          <p class="eyebrow" data-hero-anim>
+            CSBS, II Year · III Semester · MITS-DU, Gwalior
+          </p>
+
+          <h1 id="hero-heading" class="hero-title" data-hero-anim>
+            Shivansh Pathak<br />
+            <span class="hero-subtitle-italic">builds calm, intelligent software where human intent meets code.</span>
+          </h1>
+
+          <p class="hero-lead" data-hero-anim>
+            Exploring full-stack web engineering, applied machine learning, and refined interface craft
+            through practical products built from curiosity up.
+          </p>
+
+          <div class="hero-actions" data-hero-anim>
+            <a href="#projects" class="btn btn-primary" data-cursor="Explore">
+              <span>Explore Selected Work</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost" data-cursor="Reach Out">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media" data-hero-anim>
+          <figure class="portrait-frame" data-cursor="Shivansh">
+            <div class="portrait-window">
+              <img
+                src="profile.jpg"
+                alt="Portrait of Shivansh Pathak, Computer Science and Business Systems student at MITS-DU Gwalior"
+                class="portrait-img"
+                width="600"
+                height="750"
+                loading="eager"
+              />
+            </div>
+            <figcaption class="portrait-caption">
+              <span class="mono">FIG. 01</span>
+              <span>Shivansh Pathak — MITS-DU, Gwalior</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="container hero-bottom-bar">
+        <a href="#journey" class="scroll-prompt" data-cursor="Scroll">
+          <span class="scroll-line" aria-hidden="true"></span>
+          <span class="scroll-text">Scroll to read the story</span>
+        </a>
+        <div class="hero-meta-links">
+          <a href="https://github.com/ShivanshPathak4real" target="_blank" rel="noopener noreferrer" data-cursor="GitHub">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/shivanshpathak4real/" target="_blank" rel="noopener noreferrer" data-cursor="LinkedIn">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline-rule" />
+
+    <!-- 2. MY JOURNEY -->
+    <section id="journey" class="section journey-section" aria-labelledby="journey-heading">
+      <div class="container section-layout">
+        <div class="section-aside">
+          <span class="section-index mono">01 / JOURNEY</span>
+          <h2 id="journey-heading" class="section-heading">From first lines of logic to systems thinking.</h2>
+        </div>
+
+        <div class="section-body editorial-prose">
+          <p class="lead-sentence">
+            My journey into technology began with a simple habit: taking everyday digital workflows apart
+            in my head and wondering why they couldn’t feel sharper, faster, and more intuitive.
+          </p>
+          <p>
+            Stepping into the <strong>Computer Science and Business Systems (CSBS)</strong> program at
+            <strong>Madhav Institute of Technology &amp; Science (MITS-DU), Gwalior</strong>—now in my
+            <strong>II Year, III Semester</strong>—gave that curiosity a deliberate structure. Rather than
+            treating code as an isolated exercise, CSBS taught me to look at every technical decision
+            through two lenses at once: engineering rigor and real-world usefulness.
+          </p>
+          <p>
+            Over the past year, I have moved from foundational programming and problem-solving into
+            building end-to-end web projects, experimenting with machine learning models, and shaping
+            interfaces that respect clarity. Every build—whether a student-focused marketplace, a
+            community problem solver, or a classification model—has been a step toward writing cleaner
+            code and asking better questions.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline-rule" />
+
+    <!-- 3. ABOUT ME -->
+    <section id="about" class="section about-section" aria-labelledby="about-heading">
+      <div class="container section-layout">
+        <div class="section-aside">
+          <span class="section-index mono">02 / ABOUT</span>
+          <h2 id="about-heading" class="section-heading">Practical engineering with an eye for craft.</h2>
+        </div>
+
+        <div class="section-body">
+          <p class="about-intro">
+            I care about software that feels purposeful—where responsive web architecture, thoughtful UI/UX,
+            and applied AI/ML come together to solve tangible problems without unnecessary noise.
+          </p>
+
+          <div class="pillars-grid">
+            <article class="pillar-card" data-cursor="Web Dev">
+              <span class="pillar-num mono">01</span>
+              <h3 class="pillar-title">Web Development</h3>
+              <p class="pillar-text">
+                Building clean, responsive, and accessible web interfaces and application logic with a
+                focus on performance, maintainability, and intuitive user flows.
+              </p>
+            </article>
+
+            <article class="pillar-card" data-cursor="AI / ML">
+              <span class="pillar-num mono">02</span>
+              <h3 class="pillar-title">Applied AI &amp; ML</h3>
+              <p class="pillar-text">
+                Developing data-driven features, classification workflows, and smart recommendations that
+                turn raw information into helpful, actionable outputs.
+              </p>
+            </article>
+
+            <article class="pillar-card" data-cursor="UI / UX">
+              <span class="pillar-num mono">03</span>
+              <h3 class="pillar-title">UI / UX &amp; Product Sense</h3>
+              <p class="pillar-text">
+                Shaping clear visual hierarchy, typographic rhythm, and subtle motion cues so complex
+                tools feel approachable from the very first interaction.
+              </p>
+            </article>
+          </div>
+
+          <dl class="academic-strip">
+            <div class="academic-item">
+              <dt class="mono">PROGRAM</dt>
+              <dd>B.Tech in CSBS (II Year · III Sem)</dd>
+            </div>
+            <div class="academic-item">
+              <dt class="mono">ENROLLMENT NO.</dt>
+              <dd>BTCB25O1121</dd>
+            </div>
+            <div class="academic-item">
+              <dt class="mono">INSTITUTION</dt>
+              <dd>MITS-DU, Gwalior</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline-rule" />
+
+    <!-- 4. SELECTED PROJECTS (Populated dynamically via script.js for effortless editing) -->
+    <section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-index mono">03 / SELECTED PROJECTS</span>
+            <h2 id="projects-heading" class="section-heading">Selected works &amp; experiments.</h2>
+          </div>
+          <a href="https://github.com/ShivanshPathak4real" target="_blank" rel="noopener noreferrer" class="text-link mono" data-cursor="All Repos">
+            VIEW ALL ON GITHUB ↗
+          </a>
+        </div>
+
+        <div id="projects-grid" class="projects-grid" role="list">
+          <!-- Project cards rendered cleanly by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline-rule" />
+
+    <!-- 5. EXPERIENCE & ACHIEVEMENTS -->
+    <section id="experience" class="section experience-section" aria-labelledby="experience-heading">
+      <div class="container section-layout">
+        <div class="section-aside">
+          <span class="section-index mono">04 / EXPERIENCE &amp; ACHIEVEMENTS</span>
+          <h2 id="experience-heading" class="section-heading">Milestones, builds &amp; campus growth.</h2>
+          <p class="aside-note">
+            A compact view of academic milestones, collaborative builds, technical exploration, and
+            continuous learning.
+          </p>
+        </div>
+
+        <div class="section-body">
+          <ol class="timeline">
+            <li class="timeline-item" data-cursor="Milestone">
+              <div class="timeline-meta mono">2026 · III SEMESTER</div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">CSBS Sophomore &amp; Applied Systems Builder</h3>
+                <p class="timeline-org">Madhav Institute of Technology &amp; Science (MITS-DU), Gwalior</p>
+                <p class="timeline-desc">
+                  Advancing core computer science and business systems coursework while architecting
+                  web applications and ML-assisted prototypes such as CampusBazaar AI and CrowdSolve.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item" data-cursor="Hackathons">
+              <div class="timeline-meta mono">2025 – 2026 · HACKATHONS &amp; SPRINTS</div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Rapid Prototyping &amp; Collaborative Problem Solving</h3>
+                <p class="timeline-org">Student Tech Sprints &amp; Peer Build Teams</p>
+                <p class="timeline-desc">
+                  Collaborated on time-boxed problem statements—translating real campus and community
+                  pain points into working demos, clean UI flows, and clear technical pitches.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item" data-cursor="ML & Web">
+              <div class="timeline-meta mono">2025 · TECHNICAL EXPLORATION</div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Machine Learning Foundations &amp; Interactive Web</h3>
+                <p class="timeline-org">Self-Directed Projects &amp; Technical Certifications</p>
+                <p class="timeline-desc">
+                  Built end-to-end classification and utility projects—including Iris AI Classifier and
+                  Grid Storm—strengthening fundamentals in data handling, Python, and frontend craft.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item" data-cursor="Foundation">
+              <div class="timeline-meta mono">2025 · ENROLLMENT BTCB25O1121</div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Started B.Tech in Computer Science &amp; Business Systems</h3>
+                <p class="timeline-org">MITS-DU, Gwalior</p>
+                <p class="timeline-desc">
+                  Began formal undergraduate training bridging software engineering, analytics, and
+                  business-aware product thinking.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline-rule" />
+
+    <!-- 6. TECHNICAL SKILLS (Populated cleanly via script.js for easy maintenance) -->
+    <section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-index mono">05 / TECHNICAL SKILLS</span>
+            <h2 id="skills-heading" class="section-heading">Tools &amp; technologies in rotation.</h2>
+          </div>
+        </div>
+
+        <div id="skills-grid" class="skills-grid">
+          <!-- Skill categories rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline-rule" />
+
+    <!-- 7. CONTACT -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container contact-inner">
+        <span class="section-index mono">06 / CONTACT</span>
+        <h2 id="contact-heading" class="contact-title">
+          Have an idea, project, or opportunity worth building?
+        </h2>
+        <p class="contact-copy">
+          I’m always open to thoughtful conversations around web development, AI/ML experiments,
+          hackathons, and student collaborations.
+        </p>
+
+        <div class="contact-links">
+          <a
+            href="https://github.com/ShivanshPathak4real"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+            data-cursor="Open GitHub"
+          >
+            <span class="contact-label mono">GITHUB</span>
+            <span class="contact-value">github.com/ShivanshPathak4real ↗</span>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/shivanshpathak4real/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+            data-cursor="Open LinkedIn"
+          >
+            <span class="contact-label mono">LINKEDIN</span>
+            <span class="contact-value">linkedin.com/in/shivanshpathak4real ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        © <span id="current-year">2026</span> Shivansh Pathak · MITS-DU, Gwalior
+      </p>
+      <p class="footer-note mono">
+        BTCB25O1121 · Crafted with HTML, CSS, JavaScript &amp; GSAP
+      </p>
+    </div>
+  </footer>
 </body>
 </html>
